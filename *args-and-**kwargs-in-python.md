@@ -1,0 +1,1 @@
+*args and **kwargs allow us to pass a variable number of arguments to a function. 
